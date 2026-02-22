@@ -1,5 +1,13 @@
 # فارسی
 ---
+### 🚨توقف پروژه
+### ادامه توسعه این پروژه در ریپازیتوری زیر و بر اساس API های سامانه WALLIX Bastion انجام خواهد شد.
+### آخرین نسخه این پروژه یعنی 2.5.10 دقیقا مطابق با ویژگی های نسخه 2.6.0 پروژه جدید است و امکانات بعدی که صرفا با API های سامانه WALLIX Bastion قابل دسترس است، به پروژه ی جدید در لینک زیر، افزونه خواهد شد.
+
+https://github.com/sMohammad14/WABACL-api-base/tree/main
+---
+
+
 #### ⚙️ آخرین تغییرات نسخه 2.5.10 - 2025/06/12
 - هم اکنون میتواند تمام موارد را در باکس مربوطه جست و جو کنید، حتی مواردی که در یک دسترسی شرکت ندارد.
 - الگوریتم برنامه تغییر و استفاده از منابع بهینه شد.
@@ -174,6 +182,12 @@
 
 
 # English
+---
+### 🚨 Project Discontinued
+### Development of this project will continue in the repository below, based on the WALLIX Bastion system APIs.
+### The latest version of this project (2.5.10) exactly matches the features of the new project's version 2.6.0, and future enhancements, which are only accessible through the WALLIX Bastion system APIs, will be added to the new project at the link below:
+
+https://github.com/sMohammad14/WABACL-api-base/tree/main
 ---
 #### ⚙️ Release Notes v2.5.10 - 06-12-2025
 - You can now search all items in the relevant box, including items that are not covered by a given access.
